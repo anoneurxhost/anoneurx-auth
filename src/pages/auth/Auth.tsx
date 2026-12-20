@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { toast } from "@/hooks/use-toast";
 import { apiClient } from "@/services/apiClient";
-import { ArrowLeft, ChevronLeft, Loader2, ShieldCheck } from "lucide-react";
+import { ArrowLeft, Loader2, ShieldCheck } from "lucide-react";
 import PageTransition from "@/components/PageTransition";
 import { MAIN_SITE } from "@/lib/config";
 import { handBack } from "@/lib/handBack";
@@ -206,15 +206,6 @@ const Auth = () => {
       <div className="relative isolate flex min-h-screen items-center justify-center overflow-hidden px-4 py-20">
         {/* slow waving navy / violet / magenta background */}
         <AuthWaves />
-
-        <button
-          type="button"
-          onClick={() => window.location.assign(mode === "blacklink" ? `${MAIN_SITE}/blacklink` : MAIN_SITE)}
-          className="absolute left-5 top-5 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] py-2 pl-3 pr-4 text-sm text-white/80 backdrop-blur-md transition-colors hover:bg-white/[0.07] hover:text-white"
-        >
-          <ChevronLeft className="h-4 w-4" />
-          Back
-        </button>
 
         <div className="w-full max-w-[440px]">
           {(mode === "login" || mode === "blacklink") && (
