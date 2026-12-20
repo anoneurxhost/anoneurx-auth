@@ -8,8 +8,7 @@ import { toast } from "@/hooks/use-toast";
 import { apiClient } from "@/services/apiClient";
 import { ArrowLeft, ChevronLeft, Loader2, ShieldCheck } from "lucide-react";
 import PageTransition from "@/components/PageTransition";
-import AccountsClosed from "@/components/AccountsClosed";
-import { ACCOUNTS_OPEN, MAIN_SITE } from "@/lib/config";
+import { MAIN_SITE } from "@/lib/config";
 import { handBack } from "@/lib/handBack";
 import logoSvg from "@/assets/logo.jpeg";
 import { LoginComponent } from "./LoginComponent";
@@ -218,7 +217,7 @@ const Auth = () => {
         </button>
 
         <div className="w-full max-w-[440px]">
-          {((ACCOUNTS_OPEN && mode === "login") || mode === "blacklink") && (
+          {(mode === "login" || mode === "blacklink") && (
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -230,7 +229,7 @@ const Auth = () => {
           )}
 
           <div className="glass backdrop-blur-2xl bg-white/[0.04] border border-white/10 rounded-2xl shadow-2xl px-7 py-9 sm:px-10">
-            {ACCOUNTS_OPEN && mode === "login" && (
+            {mode === "login" && (
               <LoginComponent
                 brandName={brandName}
                 loading={loading}
@@ -242,7 +241,7 @@ const Auth = () => {
               />
             )}
 
-            {ACCOUNTS_OPEN && mode === "signup" && (
+            {mode === "signup" && (
               <SignupComponent
                 brandName={brandName}
                 loading={loading}
@@ -254,9 +253,8 @@ const Auth = () => {
             )}
 
             {mode === "blacklink" && <ConnectAuth />}
-            {!ACCOUNTS_OPEN && mode !== "blacklink" && <AccountsClosed />}
 
-            {ACCOUNTS_OPEN && mode === "forgot" && (
+            {mode === "forgot" && (
               <div>
                 <div className="flex flex-col items-center justify-center text-center mb-6">
                   <img src={logoSvg} alt="Anoneurx" className="w-16 h-16 object-contain mb-2" />
@@ -289,7 +287,7 @@ const Auth = () => {
               </div>
             )}
 
-            {ACCOUNTS_OPEN && mode === "verify" && (
+            {mode === "verify" && (
               <div>
                 <div className="flex flex-col items-center justify-center text-center mb-6">
                   <img src={logoSvg} alt="Anoneurx" className="w-16 h-16 object-contain mb-2" />
@@ -333,7 +331,7 @@ const Auth = () => {
               </div>
             )}
 
-            {ACCOUNTS_OPEN && mode === "reset" && (
+            {mode === "reset" && (
               <div>
                 <div className="flex flex-col items-center justify-center text-center mb-6">
                   <img src={logoSvg} alt="Anoneurx" className="w-16 h-16 object-contain mb-2" />

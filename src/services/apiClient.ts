@@ -1,6 +1,7 @@
 import { API_URL } from "@/lib/config";
 
 async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
+  if (!API_URL) throw new Error("This service isn't available right now. Please try again later.");
   let res: Response;
   try {
     res = await fetch(`${API_URL}${path}`, {

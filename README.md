@@ -20,8 +20,8 @@ npm run build
 
 ## Accounts
 
-Accounts need the API. Until `VITE_API_URL` is set at build time, the account pages say that
-accounts aren't open yet, and only Black Link sign-in works.
+Accounts need the API. Until `VITE_API_URL` is set at build time, submitting an account form
+says the service isn't available. Black Link sign-in works either way.
 
 A site sends visitors to `/?continue=<page>&state=<random>` and gets them back with the session
 in the URL fragment. `src/lib/handBack.ts` describes the format and lists the sites allowed to
