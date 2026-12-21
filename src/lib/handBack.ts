@@ -23,6 +23,14 @@ const SITES = [
   "https://docs.anoneurx.com",
   "https://support.anoneurx.com",
   "https://feedback.anoneurx.com",
+  "https://benchmark.anoneurx.com",
+  "https://careers.anoneurx.com",
+  "https://lab.anoneurx.com",
+  "https://research.anoneurx.com",
+  "https://blogs.anoneurx.com",
+  "https://magic.anoneurx.com",
+  "https://aegis.anoneurx.com",
+  "https://astra.anoneurx.com",
 ];
 
 export interface Session {
