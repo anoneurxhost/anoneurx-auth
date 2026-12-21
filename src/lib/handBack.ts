@@ -13,7 +13,14 @@
  */
 import { DASHBOARDS } from "./config";
 
-const SITES = ["https://anoneurx.com", "https://www.anoneurx.com", "https://dashboards.anoneurx.com"];
+const SITES = [
+  "https://anoneurx.com",
+  "https://www.anoneurx.com",
+  "https://dashboards.anoneurx.com",
+  "https://opensource.anoneurx.com",
+  "https://university.anoneurx.com",
+  "https://blackwall.anoneurx.com",
+];
 
 export interface Session {
   token: string;
