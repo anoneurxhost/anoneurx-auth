@@ -20,6 +20,9 @@ const SITES = [
   "https://opensource.anoneurx.com",
   "https://university.anoneurx.com",
   "https://blackwall.anoneurx.com",
+  "https://docs.anoneurx.com",
+  "https://support.anoneurx.com",
+  "https://feedback.anoneurx.com",
 ];
 
 export interface Session {
