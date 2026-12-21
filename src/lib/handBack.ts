@@ -31,6 +31,7 @@ const SITES = [
   "https://magic.anoneurx.com",
   "https://aegis.anoneurx.com",
   "https://astra.anoneurx.com",
+  "https://shield.anoneurx.com",
 ];
 
 export interface Session {
