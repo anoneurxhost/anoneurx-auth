@@ -7,6 +7,8 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
     res = await fetch(`${API_URL}${path}`, {
       ...init,
       headers: { "Content-Type": "application/json" },
+      // Saves the session cookie, so other Anoneurx sites can keep the visitor signed in.
+      credentials: "include",
       signal: AbortSignal.timeout(15_000),
     });
   } catch {
